@@ -1,0 +1,1 @@
+async function s(e,o){const t=document.getElementById("aeroscope-data-"+e);if(t)return JSON.parse(t.textContent||"");const r=new URL(e,document.baseURI).href,n=await fetch(r);if(!n.ok)throw Error(o);return n.json()}export{s as r};
